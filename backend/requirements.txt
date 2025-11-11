@@ -49,3 +49,12 @@ pytest==7.4.3
 pytest-django==4.7.0
 pytest-cov==4.1.0
 factory-boy==3.3.0
+
+# OCR
+pytesseract==0.3.10
+opencv-python==4.8.1.78
+
+# WebSockets for real-time
+channels==4.0.0
+channels-redis==4.1.0
+daphne==4.0.0

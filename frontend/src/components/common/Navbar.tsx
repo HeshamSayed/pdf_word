@@ -36,6 +36,12 @@ const Navbar: React.FC = () => {
                 <Link to="/dashboard" className="text-gray-700 hover:text-primary-600 transition-colors">
                   Dashboard
                 </Link>
+                <Link to="/history" className="text-gray-700 hover:text-primary-600 transition-colors">
+                  History
+                </Link>
+                <Link to="/settings" className="text-gray-700 hover:text-primary-600 transition-colors">
+                  Settings
+                </Link>
                 <div className="flex items-center space-x-4">
                   {user?.is_pro && (
                     <span className="bg-gradient-to-r from-primary-500 to-purple-600 text-white px-3 py-1 rounded-full text-sm font-semibold">

@@ -1,0 +1,47 @@
+# Core Django
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.5
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+PyJWT==2.8.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# Async Processing
+celery==5.3.4
+redis==5.0.1
+django-redis==5.4.0
+
+# File Processing
+PyPDF2==3.0.1
+pdf2docx==0.5.8
+Pillow==10.1.0
+python-docx==1.1.0
+reportlab==4.0.7
+pikepdf==8.7.1
+
+# Payment Processing
+stripe==7.7.0
+
+# API & Utilities
+requests==2.31.0
+python-decouple==3.8
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# Monitoring & Logging
+sentry-sdk==1.38.0
+
+# Security
+django-ratelimit==4.1.0
+python-magic==0.4.27
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
